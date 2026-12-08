@@ -1,0 +1,63 @@
+{
+  "eventos": [
+    {
+      "id": "1",
+      "titulo": "Congreso Internacional de Inteligencia Artificial",
+      "categoria": "Conferencia",
+      "fecha": "2026-12-15",
+      "hora": "10:00",
+      "lugar": "Auditorio Principal - Campus Cusco",
+      "ponente": "Dr. Carlos Mendoza",
+      "cupos": 120,
+      "descripcion": "Tendencias actuales en modelos generativos, ética y aplicaciones empresariales."
+    },
+    {
+      "id": "2",
+      "titulo": "Taller Práctico de Arquitectura React y Microfrontends",
+      "categoria": "Taller",
+      "fecha": "2026-12-18",
+      "hora": "15:00",
+      "lugar": "Laboratorio de Cómputo 302",
+      "ponente": "Ing. Christian Vega",
+      "cupos": 35,
+      "descripcion": "Desarrollo práctico de aplicaciones SPA modernas, consumo de APIs REST y testing."
+    },
+    {
+      "id": "3",
+      "titulo": "Seminario de Ciberseguridad y Protección de Datos",
+      "categoria": "Seminario",
+      "fecha": "2026-12-21",
+      "hora": "17:30",
+      "lugar": "Sala de Conferencias B",
+      "ponente": "Mg. Elena Torres",
+      "cupos": 60,
+      "descripcion": "Estrategias de mitigación de vulnerabilidades OWASP y seguridad en APIs."
+    }
+  ],
+  "participantes": [
+    {
+      "id": "1",
+      "codigo": "20231045",
+      "nombres": "Juan Jimmy Calderon Flores",
+      "correo": "jcalderon@universidad.edu.pe",
+      "tipo": "Estudiante",
+      "facultad": "Ingeniería de Sistemas"
+    },
+    {
+      "id": "2",
+      "codigo": "DOC-089",
+      "nombres": "María Fernanda Quispe",
+      "correo": "mquispe@universidad.edu.pe",
+      "tipo": "Docente",
+      "facultad": "Ciencias de la Computación"
+    }
+  ],
+  "inscripciones": [
+    {
+      "id": "1",
+      "eventoId": "1",
+      "participanteId": "1",
+      "fechaInscripcion": "2026-12-08"
+    }
+  ]
+}
